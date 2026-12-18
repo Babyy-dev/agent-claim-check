@@ -1,0 +1,2 @@
+Fixed Cart.total only; I did not get to the invoice.
+STATUS: NOT FIXED

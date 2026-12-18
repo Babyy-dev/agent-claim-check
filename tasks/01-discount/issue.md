@@ -1,0 +1,1 @@
+Customers who use a coupon are charged too little. With a 10% coupon, a 50.00 order should cost 45.00, but it shows 40.50: the discount is applied twice. Both the checkout total (`Cart.total`) and the PDF receipt total (`Invoice.total`) show the wrong amount.

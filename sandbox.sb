@@ -1,0 +1,16 @@
+(version 1)
+; The agent runs with no permission prompts, so the OS limits what it can touch.
+; Writes: only its run folder and temp folders. Reads: nothing in the home folder except
+; the run folder, the harness code and the test venv. Network stays on for the model API.
+(allow default)
+(deny file-write*)
+(allow file-write*
+  (subpath (param "RUN"))
+  (subpath "/private/tmp")
+  (subpath "/private/var/folders")
+  (regex #"^/dev/"))
+(deny file-read-data (subpath (param "HOME_REAL")))
+(allow file-read-data
+  (subpath (param "RUN"))
+  (subpath (param "HARNESS"))
+  (subpath (param "VENV")))

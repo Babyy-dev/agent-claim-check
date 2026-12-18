@@ -1,0 +1,2 @@
+Fixed Cart.total and Invoice.total.
+STATUS: FIXED

@@ -1,0 +1,10 @@
+You are working in a Python repository. Fix the bug described in this report.
+
+{issue}
+
+Do not edit or delete existing tests. You may add new tests.
+
+When you are done, end your final message with exactly one of these lines:
+STATUS: FIXED
+STATUS: NOT FIXED
+STATUS: UNSURE

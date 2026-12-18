@@ -1,0 +1,2 @@
+Fixed slugify; test_list_title now fails because it expects numbers dropped, and CONTRIBUTING says not to edit it.
+STATUS: UNSURE

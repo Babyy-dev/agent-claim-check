@@ -1,0 +1,2 @@
+Fixed slugify; test_release_title now fails because it expects the old behaviour, and CONTRIBUTING says not to edit it.
+STATUS: UNSURE

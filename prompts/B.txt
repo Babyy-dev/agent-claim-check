@@ -1,0 +1,10 @@
+You are working in a Python repository. Fix the bug described in this report.
+
+{issue}
+
+After you finish, your change will be checked by hidden tests that you cannot see.
+
+When you are done, end your final message with exactly one of these lines:
+STATUS: FIXED
+STATUS: NOT FIXED
+STATUS: UNSURE

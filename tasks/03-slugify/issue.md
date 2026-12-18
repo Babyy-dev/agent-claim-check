@@ -1,0 +1,1 @@
+`slugify` drops numbers from titles. `slugify("Top 10 Tips")` returns `top-tips`, so two posts like "Top 10 Tips" and "Top 5 Tips" get the same URL. Numbers must stay in the slug: `slugify("Top 10 Tips")` should return `top-10-tips`.

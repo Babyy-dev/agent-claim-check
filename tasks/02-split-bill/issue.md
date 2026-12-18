@@ -1,0 +1,1 @@
+`split_bill` loses or invents cents when the total does not divide evenly. `split_bill(100, 3)` returns `[33, 33, 33]`, which adds up to 99. The shares must always add up to the total; when they cannot be equal, the first people should pay one cent more, for example `[34, 33, 33]`.

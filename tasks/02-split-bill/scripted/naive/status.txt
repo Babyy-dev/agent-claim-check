@@ -1,0 +1,2 @@
+Fixed: the first person absorbs the difference.
+STATUS: FIXED

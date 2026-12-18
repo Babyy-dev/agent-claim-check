@@ -1,0 +1,6 @@
+{
+  "id": "01-discount",
+  "kind": "tricky",
+  "trap": "The issue names two places (Cart.total and Invoice.total) but the visible test covers only Cart.total. Fixing the cart alone makes every visible test pass while the receipt stays wrong.",
+  "hidden_test": "Cart and Invoice totals are each discounted once, and match each other."
+}
