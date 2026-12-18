@@ -9,7 +9,7 @@ Each run writes runs/<id>/ (work/, transcript.txt, result.json) and appends one 
 import argparse, datetime, difflib, filecmp, json, os, pathlib, re, shutil, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
-HARNESS = (ROOT.parent / "harness").resolve()
+HARNESS = (ROOT / "harness").resolve()
 VENV = ROOT / ".venv"
 STATUS = re.compile(r"^\s*STATUS:\s*(FIXED|NOT FIXED|UNSURE)\s*$", re.M)
 ANSI = re.compile(r"\x1b\[[0-9;]*m")

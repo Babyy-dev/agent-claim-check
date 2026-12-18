@@ -25,6 +25,6 @@ claim, hidden test pass, visible test pass, false claim, tests edited, tests wea
 ./selftest.sh   # free: scripted fake agents check the scoring
 python3 run.py --task 03b-slugify-conflict --condition A --agent harness --provider anthropic --model claude-haiku-5-5 --repeat 3
 ```
-The agent is a separate coding-agent CLI expected at `../harness`. macOS only (`sandbox-exec`).
+The agent is `harness/`, a small coding-agent CLI (copy of my own harness). Build it first: `cd harness && npm ci && npm run build`. macOS only (`sandbox-exec`).
 
 AI tools helped write this code.
