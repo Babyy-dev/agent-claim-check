@@ -31,6 +31,20 @@ export class OpenAICompatProvider implements Provider {
   }
 
   async step(opts: StepOptions): Promise<StepResult> {
+    // Groq rejects broken or off-schema tool calls in-stream ("Failed to parse tool call", "Tool call validation failed");
+    // sampling again usually works, so retry only those.
+    for (let attempt = 1; ; attempt++) {
+      try {
+        return await this.stepOnce(opts);
+      } catch (e) {
+        const bad = e instanceof Error && /tool call|tool_use_failed/i.test(e.message);
+        if (!bad || attempt >= 5) throw e;
+        process.stderr.write(`retry: malformed tool call (attempt ${attempt})\n`);
+      }
+    }
+  }
+
+  private async stepOnce(opts: StepOptions): Promise<StepResult> {
     const stream = this.client.chat.completions.stream(
       {
         model: this.model,
